@@ -5,6 +5,19 @@
   "license": "Apache-2.0",
   "description": "Biddalok - School & Institution Management System by SoftDows",
   "author": "Ansar Ahammad (Founder, SoftDows) <ahammadansar75@gmail.com>",
+  "maintainers": [
+    {
+      "name": "Md Golam Rasul",
+      "email": "syntaxstudiobd@gmail.com",
+      "url": "https://github.com/solobd"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Md Golam Rasul (Syntax Studio BD)",
+      "email": "syntaxstudiobd@gmail.com"
+    }
+  ],
   "homepage": "https://softdows.com/biddalok",
   "main": "electron/main.cjs",
   "type": "module",

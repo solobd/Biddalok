@@ -8,6 +8,8 @@
 [![CodeQL Static Analysis](https://github.com/AhammadAnsar/Biddalok/actions/workflows/codeql.yml/badge.svg)](https://github.com/AhammadAnsar/Biddalok/actions/workflows/codeql.yml)
 [![Secret Detection](https://github.com/AhammadAnsar/Biddalok/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/AhammadAnsar/Biddalok/actions/workflows/secret-scan.yml)
 
+> **Maintainer:** From December 2026, Biddalok is maintained by **Md Golam Rasul** ([Syntax Studio BD](https://github.com/solobd)) — issues, releases and deployment are handled here. Original author: Ansar Ahammad (SoftDows).
+
 ---
 
 ## Overview

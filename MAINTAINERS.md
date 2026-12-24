@@ -4,14 +4,16 @@ This file lists the verified active maintainers of **Biddalok (বিদ্য�
 
 ---
 
-## Lead Maintainer & Founder
+## Lead Maintainer
 
 | Name | Organization | Role | Scope |
 | :--- | :--- | :--- | :--- |
-| **Ansar Ahammad** | SoftDows | Founder & Lead Maintainer | Overall architecture, product direction, Electron/Web core, releases, licensing & governance |
+| **Md Golam Rasul** | Syntax Studio BD | Lead Maintainer (from December 2026) | Overall maintenance, releases, deployment, issues & support |
+| **Ansar Ahammad** | SoftDows | Founder & Original Author | Original architecture and development |
 
-- **Website:** https://softdows.com/biddalok
-- **GitHub Handle (referenced in release manifest):** `@AhammadAnsar` *(verify active repository remote before publishing)*
+- **Maintainer GitHub:** [@solobd](https://github.com/solobd)
+- **Live app:** https://solobd.github.io/Biddalok/
+- **Contact:** syntaxstudiobd@gmail.com
 - **Contact:** Use GitHub Issues / Discussions for general technical topics, and see [SECURITY.md](./SECURITY.md) for private security disclosures. *(Owner note: confirm whether `ahammadansar75@gmail.com` or a dedicated project/security email such as `security@softdows.com` should be published here before public launch.)*
 
 ---
