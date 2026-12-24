@@ -1,0 +1,1 @@
+if(typeof window!=='undefined'&&(window.location.protocol==='http:'||window.location.protocol==='https:')&&'serviceWorker'in navigator){window.addEventListener('load',()=>{navigator.serviceWorker.register('./sw.js',{scope:'./'}).catch(()=>{})})}
