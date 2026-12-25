@@ -2,11 +2,13 @@
 
 **Offline-first school and educational institution management system built for secondary schools, madrasahs, and colleges in Bangladesh.**
 
+🌐 **[Live Demo](https://solobd.github.io/Biddalok/)** · ⬇️ **[Download Windows App (v1.1.2)](https://github.com/solobd/Biddalok/releases/tag/v1.1.2)** · ⭐ Star this repo if it helps your institution!
+
 [বাংলা সংস্করণ (README.bn.md)](./README.bn.md) · [Technical Architecture](./docs/TECHNICAL_DOCUMENTATION.md) · [Website Deployment Guide](./docs/WEBSITE_DEPLOYMENT_GUIDE.md) · [Readiness Report](./docs/FINAL_OSS_READINESS_REPORT.md) · [License Review](./docs/LICENSE_DECISION_REPORT.md) · [Roadmap](./ROADMAP.md) · [Security](./SECURITY.md) · [Privacy](./PRIVACY.md)
 
-[![CI](https://github.com/AhammadAnsar/Biddalok/actions/workflows/ci.yml/badge.svg)](https://github.com/AhammadAnsar/Biddalok/actions/workflows/ci.yml)
-[![CodeQL Static Analysis](https://github.com/AhammadAnsar/Biddalok/actions/workflows/codeql.yml/badge.svg)](https://github.com/AhammadAnsar/Biddalok/actions/workflows/codeql.yml)
-[![Secret Detection](https://github.com/AhammadAnsar/Biddalok/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/AhammadAnsar/Biddalok/actions/workflows/secret-scan.yml)
+[![CI](https://github.com/solobd/Biddalok/actions/workflows/ci.yml/badge.svg)](https://github.com/solobd/Biddalok/actions/workflows/ci.yml)
+[![CodeQL Static Analysis](https://github.com/solobd/Biddalok/actions/workflows/codeql.yml/badge.svg)](https://github.com/solobd/Biddalok/actions/workflows/codeql.yml)
+[![Secret Detection](https://github.com/solobd/Biddalok/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/solobd/Biddalok/actions/workflows/secret-scan.yml)
 
 > **Maintainer:** From December 2026, Biddalok is maintained by **Md Golam Rasul** ([Syntax Studio BD](https://github.com/solobd)) — issues, releases and deployment are handled here. Original author: Ansar Ahammad (SoftDows).
 
@@ -185,7 +187,7 @@ flowchart TB
 
 ### 1. Clone and Install
 ```bash
-git clone https://github.com/AhammadAnsar/Biddalok.git
+git clone https://github.com/solobd/Biddalok.git
 cd Biddalok
 npm ci
 ```
